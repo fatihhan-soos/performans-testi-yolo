@@ -1,0 +1,4 @@
+yolo11x*.pt
+*.pth
+*.onnx
+*.weights

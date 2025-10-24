@@ -1,0 +1,1 @@
+yolo detect predict show=False show=False imgsz=600 batch=1 source=indir.mp4 model=yolo11n.pt
